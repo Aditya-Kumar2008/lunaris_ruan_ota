@@ -1,19 +1,19 @@
 {
   "response": [
     {
-      "filename": "Lunaris-AOSP-ruan-Community-3.13-GMS-2026113014.zip",
-      "download": "https://drive.usercontent.google.com/download?id=11M2VlcylWu9PAW3DT8IGVDth64DeidFm&export=download&confirm=t",
-      "timestamp": 1796049208,
-      "sha256": "3aa613a53604b57467a1002b0f9994adc8eb421bd84e4801201fa4c3fe65894f",
-      "md5": "0c9ab7bac46c2bb675523aebad667837",
-      "size": 2628487049,
+      "filename": "Lunaris-AOSP-ruan-Community-3.13-GMS-2026113016.zip",
+      "download": "https://drive.usercontent.google.com/download?id=17sdjatqEjtgnpcNaISQ458M_P8RdoRug&export=download&confirm=t",
+      "timestamp": 1796054386,
+      "sha256": "fd8dadc1e137b904fe46bb0f6065fb19aac7a6b42ab5dcc3e11185db832f45c0",
+      "md5": "705be6774a9682176f9bbc981ac6eb3b",
+      "size": 2628449180,
       "version": "3.13",
       "buildtype": "Community",
       "maintainer": "Aditya (@NotYoursAditya)",
       "device": "ruan",
       "os_patch_level": "2026-11-01",
       "os_sdk_level": 36,
-      "ota_property_files": "payload_metadata.bin:4270:108023,payload.bin:4270:2628479285,payload_properties.txt:2628483613:156,apex_info.pb:2081:1300,care_map.pb:3428:795,metadata:69:678,metadata.pb:815:1218"
+      "ota_property_files": "payload_metadata.bin:4270:108025,payload.bin:4270:2628441416,payload_properties.txt:2628445744:156,apex_info.pb:2081:1300,care_map.pb:3428:795,metadata:69:678,metadata.pb:815:1218"
     }
   ]
 }
