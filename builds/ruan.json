@@ -1,3 +1,19 @@
 {
-  "response": []
+  "response": [
+    {
+      "filename": "Lunaris-AOSP-ruan-Community-3.13-GMS-2026113001.zip",
+      "download": "https://drive.usercontent.google.com/download?id=1bIsKKsd_prL5thMTnYvLtxbXTdiJ6LSL&export=download&confirm=t",
+      "timestamp": 1796000720,
+      "sha256": "f2dda82dd98dffa530ebd2d351c2dca5b7d01a308b7f64c04d5359d68c6caaab",
+      "md5": "9a6abce751b237049dd4687ec11f4853",
+      "size": 2627848724,
+      "version": "3.13",
+      "buildtype": "Community",
+      "maintainer": "Aditya (@NotYoursAditya)",
+      "device": "ruan",
+      "os_patch_level": "2026-11-01",
+      "os_sdk_level": 36,
+      "ota_property_files": "payload_metadata.bin:4270:107969,payload.bin:4270:2627840960,payload_properties.txt:2627845288:156,apex_info.pb:2081:1300,care_map.pb:3428:795,metadata:69:678,metadata.pb:815:1218"
+    }
+  ]
 }
